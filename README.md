@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة globusfs للغة APL
 
 مكتبة globusfs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `globusfs`.
